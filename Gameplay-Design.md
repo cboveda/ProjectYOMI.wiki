@@ -4,6 +4,8 @@
 - This game is fundamentally about observing your opponent, knowing their motivations and patterns, and selecting the correct move to counter them.
 - Effectively countering your opponent will require game knowledge of move interactions, character effects, special moves, and combo chains, and the ability to apply that knowledge rapidly within the short turn duration.
 
+---
+
 # Gameplay Loop
 
 - The gameplay loop consists the following core elements:
@@ -17,6 +19,8 @@
     - Match 
         - A match consists of a series of rounds in a best of *X* format. 
         - Thus by winning enough turns a player can win a round, and by winning enough rounds they can win a match.        
+
+---
 
 # Moves
 
@@ -75,6 +79,7 @@
 
 - All characters will have combo sequences that will do extra damage if selected.
 - Sometimes the combo may include repeat moves (ex: light -> light -> heavy)
+- Generally, parry is not a combo follow-up option
 - The extra damage bonus will be minor. 
     - Not so significant that risking the combo move is always the best choice, but 
     - Not so insignificant that it does not have an impact on the round 
@@ -84,6 +89,9 @@
     - This decision to obscure that information will be evaluated during playtesting.
     - Perhaps the opponent combo chain could be shown for "casual" format games, and hidden for "competetive" format games.
 - After a special move or after losing their combo, no move will be empowered--the player must get an opening by landing a hit with another move to start a new combo sequence.
+- Combo chains will be defined by the the current move, the follow-up move if the current move started a combo sequence, and the follow-up move if the current move was already part of a sequence.
+
+---
 
 # Characters
 
@@ -95,7 +103,18 @@
 ### Combo Chains
 
 - The combo chains for the strength character heavily favor heavy attacks.
-- `TODO`
+
+    | Move | If move started combo | If move is part of combo |
+    | --- | --- | --- |
+    | `Light` | `Light` | `Heavy` |
+    | `Heavy` | `Light` | `Grab` |
+    | `Parry` | `Heavy` | `Heavy` |
+    | `Grab` | `Grab` | `Heavy` |
+
+- Example sequences:
+    - `Light`, `Light`, `Heavy`, `Grab`, `Heavy`
+    - `Heavy`, `Grab`, `Light`, `Heavy`
+    - `Grab`, `Grab`, `Heavy`, `Light`, `Heavy`
 
 ### Special Move
 
@@ -106,7 +125,18 @@
 ### Combo Chains
 
 - The combo chains for the agility character heavily favor light attacks.
-- `TODO`
+
+    | Move | If move started combo | If move is part of combo |
+    | --- | --- | --- |
+    | Light | Light | Heavy |
+    | Heavy | Light | Grab |
+    | Parry | Heavy | Heavy |
+    | Grab | Grab | Heavy |
+
+- Example sequences:
+    - `Light`, `Light`, `Heavy`, `Grab`, `Heavy`
+    - `Heavy`, `Grab`, `Light`, `Heavy`
+    - `Grab`, `Grab`, `Heavy`, `Light`, `Heavy`
 
 ### Special Move
 
