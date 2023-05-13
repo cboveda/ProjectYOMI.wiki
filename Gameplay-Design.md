@@ -82,19 +82,19 @@
 - All characters will have combo sequences that will do extra damage if selected.
 - Generally, parry is not a combo follow-up option
 - After after losing their combo, no move will be empowered--the player must get an opening by landing a hit with another move to start a new combo sequence.
-- Combo chains definitions will have two parts: the follow-up move if the hit was the start of a combo, and the follow-up move if the hit was itself part of a combo.
+- Combo chain definitions for each character will have two parts: the follow-up move if the hit was the start of a combo, and the follow-up move if the hit was itself part of a combo.
 - Combos do not end. A player may continue selecting their empowered combo sequence for as long as they choose to. 
 - Each character will have a single move that is emphasized in their combo chains
-    - That move will only combo into itself in a combo sequence. 
+    - That move will only combo into itself in a combo sequence when it is not the opening move. 
     - This means that eventually the combo will get "stale" with repeat moves, unless a special is used to reset the sequence (and keep the damage amp) or a different move is selected to start a new sequence (and lose the damage amp).
 
-### Strategy
+### Strategy Impact
 
 - The extra damage bonus from a combo move will be minor. 
     - Not so significant that risking the combo move is always the best choice, but 
     - Not so insignificant that it does not have an impact on the round 
     - Perhaps in the range of 25%-34% extra damage, so that hitting 3 or 4 combo empowered moves removes one total move required to reduce opponent health to 0. 
-- The opponent's combo move chain will not be displayed to the player. 
+- The opponent's combo chain will not be displayed to the player. 
     - This encourages players to learn the combos of other characters, to know what the follow ups are and how to counter them.
     - This decision to obscure that information will be evaluated during playtesting.
     - Perhaps the opponent combo chain could be shown for "casual" format games, and hidden for "competetive" format games.
@@ -105,11 +105,16 @@
 ### Specials in Combos
 
 - Specials may be used as part of a combo sequence or as part of an opener.
-- Because of how specials may be used at any time, they are not included in the combo chain tables in the [Characters](#Characters) section below for clarity.
+- Because combos do not affect the ability to use a special, specials are not included in the combo chain tables in the [Characters](#Characters) section for clarity.
 - If used as part of a combo sequence, they will receive the combo damage benefit.
 - After using a special move, ANY move will count as continuing the combo sequence:
     - The damage amplification will be applied.
     - Normal combo sequencing would apply from that point.
+
+### Clashes in Combos
+
+- When a clash occurs during a combo sequence, the combo state is returned to neutral, and neither player has an active combo sequence.
+- Both players will take the standard amount of chip damage.
 
 ---
 
@@ -140,7 +145,7 @@
 
 ### Special Move
 
-- `TODO`
+- `//TODO`
 
 ## Agility
 
@@ -164,7 +169,7 @@
 
 ### Special Move
 
-- `TODO`
+- `//TODO`
 
 ## Finesse
 
@@ -188,4 +193,12 @@
 
 ### Special Move
 
-- `TODO`
+- `//TODO`
+
+---
+
+# Additional Mechanics
+
+## Ring Out
+
+`//TODO`
