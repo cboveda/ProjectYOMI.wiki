@@ -90,6 +90,17 @@
     - Perhaps the opponent combo chain could be shown for "casual" format games, and hidden for "competetive" format games.
 - After a special move or after losing their combo, no move will be empowered--the player must get an opening by landing a hit with another move to start a new combo sequence.
 - Combo chains will be defined by the the current move, the follow-up move if the current move started a combo sequence, and the follow-up move if the current move was already part of a sequence.
+- Combos do not end. A player may continue selecting their empowered combo sequence for as long as they choose to. 
+- However, each character will have a move that is emphasized, and that move will only combo into itself in a combo sequence. This means that eventually the combo will get "stale", unless a special is used to reset the sequence or a different move is selected to start a new sequence.
+
+### Specials in Combos
+
+- Specials may be used as part of a combo sequence or as part of an opener.
+- Because of how specials may be used at any time, they are not included in the combo chain tables in the [Characters](#Characters) section below for clarity.
+- If used as part of a combo sequence, they will receive the combo damage benefit.
+- After using a special move, ANY move will count as continuing the combo sequence:
+    - The damage amplification will be applied.
+    - Normal combo sequencing would apply from that point.
 
 ---
 
@@ -102,19 +113,21 @@
 
 ### Combo Chains
 
-- The combo chains for the strength character heavily favor heavy attacks.
+- Focus move: `Heavy`.
+- Combo Table:
 
     | Move | If move started combo | If move is part of combo |
     | --- | --- | --- |
-    | `Light` | `Light` | `Heavy` |
-    | `Heavy` | `Light` | `Grab` |
-    | `Parry` | `Heavy` | `Heavy` |
-    | `Grab` | `Grab` | `Heavy` |
+    | `Light` | `Heavy` | `Heavy` |
+    | `Heavy` | `Grab` | `Heavy` |
+    | `Parry` | `Heavy` | `---` |
+    | `Grab` | `Light` | `Heavy` |
 
 - Example sequences:
-    - `Light`, `Light`, `Heavy`, `Grab`, `Heavy`
-    - `Heavy`, `Grab`, `Light`, `Heavy`
-    - `Grab`, `Grab`, `Heavy`, `Light`, `Heavy`
+    - `Light`, `Heavy`, `Heavy`
+    - `Heavy`, `Grab`, `Heavy`, `Heavy`
+    - `Parry`, `Heavy`
+    - `Grab`, `Light`, `Heavy`
 
 ### Special Move
 
@@ -124,19 +137,21 @@
 
 ### Combo Chains
 
-- The combo chains for the agility character heavily favor light attacks.
+- Focus move: `Light`.
+- Combo Table:
 
     | Move | If move started combo | If move is part of combo |
     | --- | --- | --- |
-    | Light | Light | Heavy |
-    | Heavy | Light | Grab |
-    | Parry | Heavy | Heavy |
-    | Grab | Grab | Heavy |
+    | `Light` | `Grab` | `Light` |
+    | `Heavy` | `Light` | `Light` |
+    | `Parry` | `Light` | `---` |
+    | `Grab` | `Heavy` | `Light` |
 
 - Example sequences:
-    - `Light`, `Light`, `Heavy`, `Grab`, `Heavy`
-    - `Heavy`, `Grab`, `Light`, `Heavy`
-    - `Grab`, `Grab`, `Heavy`, `Light`, `Heavy`
+    - `Light`, `Grab`, `Light`
+    - `Heavy`, `Light`, `Light`
+    - `Parry`, `Light`
+    - `Grab`, `Heavy`, `Light`, `Light`
 
 ### Special Move
 
@@ -146,8 +161,21 @@
 
 ### Combo Chains
 
-- The combo chains for the finesse character heavily favor grab attacks.
-- `TODO`
+- Focus move: `Grab`.
+- Combo Table:
+
+    | Move | If move started combo | If move is part of combo |
+    | --- | --- | --- |
+    | `Light` | `Heavy` | `Grab` |
+    | `Heavy` | `Grab` | `Grab` |
+    | `Parry` | `Grab` | `---` |
+    | `Grab` | `Light` | `Grab` |
+
+- Example sequences:
+    - `Light`, `Heavy`, `Grab`
+    - `Heavy`, `Grab`, `Grab`
+    - `Parry`, `Grab`
+    - `Grab`, `Light`, `Grab`, `Grab`
 
 ### Special Move
 
