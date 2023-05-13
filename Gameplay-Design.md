@@ -26,7 +26,7 @@ Thus by winning enough turns a player can win a round, and by winning enough rou
     - *I know that you know that I know that...*
 
 
-![Diagram showing the interactions between all of the core moves](/images/CoreMoveInteractions-2.png)
+[[/images/CoreMoveInteractions-2.png|Diagram showing the interactions between all of the core moves]]
 
 ## Special
 
