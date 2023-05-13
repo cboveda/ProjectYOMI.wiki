@@ -91,7 +91,11 @@
 - After a special move or after losing their combo, no move will be empowered--the player must get an opening by landing a hit with another move to start a new combo sequence.
 - Combo chains will be defined by the the current move, the follow-up move if the current move started a combo sequence, and the follow-up move if the current move was already part of a sequence.
 - Combos do not end. A player may continue selecting their empowered combo sequence for as long as they choose to. 
-- However, each character will have a move that is emphasized, and that move will only combo into itself in a combo sequence. This means that eventually the combo will get "stale", unless a special is used to reset the sequence or a different move is selected to start a new sequence.
+- However, each character will have a move that is emphasized, and that move will only combo into itself in a combo sequence. This means that eventually the combo will get "stale" with repeat moves, unless a special is used to reset the sequence (and keep the damage amp) or a different move is selected to start a new sequence (and lose the damage amp).
+- After a hit, the player will have to decide each turn to choose the combo move for extra damage, or to attempt to counter the counter to their combo move.
+
+[[/images/ComboDecisionMakingExample.png|A diagram illustrating the decision making challenge introduced by the combo system]]
+
 
 ### Specials in Combos
 
