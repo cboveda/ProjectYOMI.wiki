@@ -177,10 +177,15 @@
     </table>
 
 - Example sequences:
-    - `Light`, `Heavy`, `Heavy`
-    - `Heavy`, `Grab`, `Heavy`, `Heavy`
-    - `Parry`, `Heavy`
-    - `Grab`, `Light`, `Heavy`
+
+    *(MU) = Mix-up hit, (N) = Normal hit*
+    
+    - `Light` >> `Heavy` >> `Heavy`
+    - `Light` >> `Light` (MU) >> `Heavy`
+    - `Light` >> `Light` (MU) >> `Parry` (MU) >> `Heavy` >> `Heavy`
+    - `Light` >> `Light` (N) >> `Heavy` >>  `Heavy` (MU) >> `Grab`
+    
+
 
 ### Special Move
 
@@ -225,10 +230,12 @@
     </table>
 
 - Example sequences:
-    - `Light`, `Grab`, `Light`
-    - `Heavy`, `Light`, `Light`
-    - `Parry`, `Light`
-    - `Grab`, `Heavy`, `Light`, `Light`
+
+    *(MU) = Mix-up hit, (N) = Normal hit*
+    
+    - `Parry` >> `Light` >> `Light`
+    - `Parry` >> `Heavy` (MU) >> `Light` >> `Grab` >> `Light`
+    - `Parry` >> `Heavy` (N) >> `Heavy` (MU) >> `Light` >> `Light`
 
 ### Special Move
 
@@ -273,10 +280,12 @@
     </table>
 
 - Example sequences:
-    - `Light`, `Light`, `Grab`
-    - `Heavy`, `Grab`
-    - `Parry`, `Light`, `Grab`
-    - `Grab`, `Light`, `Grab`, `Grab`
+
+    *(MU) = Mix-up hit, (N) = Normal hit*
+    
+    - `Heavy` >> `Grab` >> `Grab`
+    - `Heavy` >> `Parry` (MU) >> `Light` >> `Grab`
+    - `Heavy` >> `Parry` (N) >> `Heavy` >> `Light` (MU) >> `Light` >> `Grab`
 
 ### Special Move
 
