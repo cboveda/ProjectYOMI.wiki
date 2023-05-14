@@ -202,3 +202,9 @@
 ## Ring Out
 
 `//TODO`
+
+
+# Scratch Notes
+
+- What if parry wasn’t it’s own move, but what happens when you clash during someone’s combo? Would that give too much advantage to defenders? Should it start a combo for the player that parried, or should it return to neutral game
+- Changing parry would allow for a new fourth core move that would fit better into combo strings. Or, the removal of the fourth move…
