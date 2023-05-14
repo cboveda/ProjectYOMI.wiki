@@ -134,6 +134,17 @@
 - Both players will take the standard amount of chip damage.
 - Therefore, forcing a clash is a way to challenge a combo and break it.
 
+# Evaluating Combat
+
+- Evaluation of each turn depends on a combination of the following:
+    - Is the game in a neutral state, or did a player get a hit last turn?
+    - If a player got a hit last turn, were they in a combo?
+    - If a player is in a combo, did the last hit refresh their combo tree (i.e. a special or successful mix-up)?
+    - If a player is in a combo, is their current move a continuation of the combo path, a mix-up option, or neither?
+- The following diagram illustrates the 5 possible outcomes after a light attack combo opener (using the "Finesse" character tree).
+
+    [[/images/CombatEvaluationExample.png|Visual representation of an example of combat evaluation]]
+    
 ---
 
 # Characters
