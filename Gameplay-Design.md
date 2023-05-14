@@ -98,23 +98,38 @@
     - This encourages players to learn the combos of other characters, to know what the follow ups are and how to counter them.
     - This decision to obscure that information will be evaluated during playtesting.
     - Perhaps the opponent combo chain could be shown for "casual" format games, and hidden for "competetive" format games.
-- After a hit, the player will have to decide each turn to choose the combo move for extra damage, or to attempt to counter the counter to their combo move.
+- After a hit, the player will have to decide each turn to choose the combo move for extra damage, or to attempt to counter the counter to their combo move. Countering the counter to a move is called a [mix-up](#mix-ups).
 
-[[/images/ComboDecisionMakingExample.png|A diagram illustrating the decision making challenge introduced by the combo system]]
+
+### Mix-ups
+
+- A mix-up is when a player selects an option that counters the counter to their combo path.
+- Successfully landing a mix-up will count as continuing a combo
+    - The combo count will increase
+    - The move will benefit from being part of a combo
+    - The combo path is "reset", such that the next follow-up is determined as if the mix-up was a new opener.
+- If a player chooses the mix-up option and achieves a hit, but the opponent had not picked the counter to their natural combo, then
+    - The combo count will increase, however
+    - The move will **not** benefit from being part of a combo, and 
+    - That hit will **not** be considered an opener.
+
+[[/images/ComboPathsAndMix-ups.png|A diagram illustrating the decision making challenge introduced by the combo system]]
 
 ### Specials in Combos
 
 - Specials may be used as part of a combo sequence or as part of an opener.
-- Because combos do not affect the ability to use a special, specials are not included in the combo chain tables in the [Characters](#Characters) section for clarity.
+- Because combos do not affect the ability to use a special, specials are not included in the combo path tables in the [Characters](#Characters) section for clarity.
 - If used as part of a combo sequence, they will receive the combo damage benefit.
-- After using a special move, ANY move will count as continuing the combo sequence:
-    - The damage amplification will be applied.
-    - Normal combo sequencing would apply from that point.
+- After using a special move, ANY move will count as continuing the combo sequence, similar to mix-ups:
+    - The combo count will increase
+    - The move will benefit from being part of a combo
+    - The combo path is "reset", such that the next follow-up is determined as if the move was a new opener.
 
 ### Clashes in Combos
 
 - When a clash occurs during a combo sequence, the combo state is returned to neutral, and neither player has an active combo sequence.
 - Both players will take the standard amount of chip damage.
+- Therefore, forcing a clash is a way to challenge a combo and break it.
 
 ---
 
@@ -125,17 +140,41 @@
 
 ## Strength
 
-### Combo Chains
+### Combo Paths
 
 - Focus move: `Heavy`.
 - Combo Table:
 
-    | Move | If move started combo | If move is part of combo |
-    | --- | --- | --- |
-    | `Light` | `Heavy` | `Heavy` |
-    | `Heavy` | `Grab` | `Heavy` |
-    | `Parry` | `Heavy` | `---` |
-    | `Grab` | `Light` | `Heavy` |
+    <table>
+        <tr>
+            <th rowspan=2>Last Move</th>
+            <th colspan=2 style="text-align: center">Next Move</th>
+        </tr>
+        <tr>
+            <th>Was last move an opener, mix-up, or used after special?</th>
+            <th>Else</th>
+        </tr>
+        <tr>
+            <td><code>Light</code></td>
+            <td><code>Heavy</code></td>
+            <td><code>Heavy</code></td>
+        </tr>
+        <tr>
+            <td><code>Heavy</code></td>
+            <td><code>Grab</code></td>
+            <td><code>Heavy</code></td>
+        </tr>
+        <tr>
+            <td><code>Parry</code></td>
+            <td><code>Heavy</code></td>
+            <td><code>Light</code></td>
+        </tr>
+        <tr>
+            <td><code>Grab</code></td>
+            <td><code>Light</code></td>
+            <td><code>Heavy</code></td>
+        </tr>
+    </table>
 
 - Example sequences:
     - `Light`, `Heavy`, `Heavy`
@@ -149,17 +188,41 @@
 
 ## Agility
 
-### Combo Chains
+### Combo Paths
 
 - Focus move: `Light`.
 - Combo Table:
 
-    | Move | If move started combo | If move is part of combo |
-    | --- | --- | --- |
-    | `Light` | `Grab` | `Light` |
-    | `Heavy` | `Light` | `Light` |
-    | `Parry` | `Light` | `---` |
-    | `Grab` | `Heavy` | `Light` |
+    <table>
+        <tr>
+            <th rowspan=2>Last Move</th>
+            <th colspan=2 style="text-align: center">Next Move</th>
+        </tr>
+        <tr>
+            <th>Was last move an opener, mix-up, or used after special?</th>
+            <th>Else</th>
+        </tr>
+        <tr>
+            <td><code>Light</code></td>
+            <td><code>Grab</code></td>
+            <td><code>Light</code></td>
+        </tr>
+        <tr>
+            <td><code>Heavy</code></td>
+            <td><code>Light</code></td>
+            <td><code>Light</code></td>
+        </tr>
+        <tr>
+            <td><code>Parry</code></td>
+            <td><code>Light</code></td>
+            <td><code>Grab</code></td>
+        </tr>
+        <tr>
+            <td><code>Grab</code></td>
+            <td><code>Heavy</code></td>
+            <td><code>Light</code></td>
+        </tr>
+    </table>
 
 - Example sequences:
     - `Light`, `Grab`, `Light`
@@ -173,17 +236,41 @@
 
 ## Finesse
 
-### Combo Chains
+### Combo Paths
 
 - Focus move: `Grab`.
 - Combo Table:
 
-    | Move | If move started combo | If move is part of combo |
-    | --- | --- | --- |
-    | `Light` | `Light` | `Grab` |
-    | `Heavy` | `Grab` | `---` |
-    | `Parry` | `Light` | `---` |
-    | `Grab` | `Light` | `Grab` |
+    <table>
+        <tr>
+            <th rowspan=2>Last Move</th>
+            <th colspan=2 style="text-align: center">Next Move</th>
+        </tr>
+        <tr>
+            <th>Was last move an opener, mix-up, or used after special?</th>
+            <th>Else</th>
+        </tr>
+        <tr>
+            <td><code>Light</code></td>
+            <td><code>Light</code></td>
+            <td><code>Grab</code></td>
+        </tr>
+        <tr>
+            <td><code>Heavy</code></td>
+            <td><code>Grab</code></td>
+            <td><code>Grab</code></td>
+        </tr>
+        <tr>
+            <td><code>Parry</code></td>
+            <td><code>Light</code></td>
+            <td><code>Heavy</code></td>
+        </tr>
+        <tr>
+            <td><code>Grab</code></td>
+            <td><code>Light</code></td>
+            <td><code>Grab</code></td>
+        </tr>
+    </table>
 
 - Example sequences:
     - `Light`, `Light`, `Grab`
@@ -202,9 +289,3 @@
 ## Ring Out
 
 `//TODO`
-
-
-# Scratch Notes
-
-- What if parry wasn’t it’s own move, but what happens when you clash during someone’s combo? Would that give too much advantage to defenders? Should it start a combo for the player that parried, or should it return to neutral game
-- Changing parry would allow for a new fourth core move that would fit better into combo strings. Or, the removal of the fourth move…
