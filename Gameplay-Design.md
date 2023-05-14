@@ -2,7 +2,7 @@
 
 - **Yomi** as defined by the Fighting Game Glossary [(:link:)](https://glossary.infil.net/?t=Yomi) is to "read your opponent's intentions and counter them."
 - This game is fundamentally about observing your opponent, knowing their motivations and patterns, and selecting the correct move to counter them.
-- Effectively countering your opponent will require game knowledge of move interactions, character effects, special moves, and combo chains, and the ability to apply that knowledge rapidly within the short turn duration.
+- Effectively countering your opponent will require game knowledge of move interactions, character effects, special moves, and combo paths, and the ability to apply that knowledge rapidly within the short turn duration.
 
 ---
 
@@ -45,7 +45,7 @@
     - *I know that you know that I know that...*
 - Clashes, or situations where both characters selected the same move, will do chip damage to both players to prevent rounds getting stalled or taking too long.
 
-[[/images/CoreMoveInteractions.png|Diagram showing the interactions between all of the core moves]]
+    [[/images/CoreMoveInteractions.png|Diagram showing the interactions between all of the core moves]]
 
 ## Special
 
@@ -62,7 +62,7 @@
         - Player B knows that Player B may play Heavy to counter the counters, so they select Light Attack.
         - Player A selects the Special to read the Light attack from Player B.
 
-[[/images/SpecialMoveInteractions.png|Diagram showing the interactions between moves when specials are active]]
+    [[/images/SpecialMoveInteractions.png|Diagram showing the interactions between moves when specials are active]]
 
 ### Effects
 
@@ -82,9 +82,9 @@
 - All characters will have combo sequences that will do extra damage if selected.
 - Generally, parry is not a combo follow-up option
 - After after losing their combo, no move will be empowered--the player must get an opening by landing a hit with another move to start a new combo sequence.
-- Combo chain definitions for each character will have two parts: the follow-up move if the hit was the start of a combo, and the follow-up move if the hit was itself part of a combo.
+- Combo path definitions for each character will have two parts: the follow-up move if the hit was the start of a combo, and the follow-up move if the hit was itself part of a combo.
 - Combos do not end. A player may continue selecting their empowered combo sequence for as long as they choose to. 
-- Each character will have a single move that is emphasized in their combo chains
+- Each character will have a single move that is emphasized in their combo paths
     - That move will only combo into itself in a combo sequence when it is not the opening move. 
     - This means that eventually the combo will get "stale" with repeat moves, unless a special is used to reset the sequence (and keep the damage amp) or a different move is selected to start a new sequence (and lose the damage amp).
 
@@ -94,10 +94,10 @@
     - Not so significant that risking the combo move is always the best choice, but 
     - Not so insignificant that it does not have an impact on the round 
     - Perhaps in the range of 25%-34% extra damage, so that hitting 3 or 4 combo empowered moves removes one total move required to reduce opponent health to 0. 
-- The opponent's combo chain will not be displayed to the player. 
+- The opponent's combo path will not be displayed to the player. 
     - This encourages players to learn the combos of other characters, to know what the follow ups are and how to counter them.
     - This decision to obscure that information will be evaluated during playtesting.
-    - Perhaps the opponent combo chain could be shown for "casual" format games, and hidden for "competetive" format games.
+    - Perhaps the opponent combo path could be shown for "casual" format games, and hidden for "competetive" format games.
 - After a hit, the player will have to decide each turn to choose the combo move for extra damage, or to attempt to counter the counter to their combo move. Countering the counter to a move is called a [mix-up](#mix-ups).
 
 
@@ -113,7 +113,7 @@
     - The move will **not** benefit from being part of a combo, and 
     - That hit will **not** be considered an opener.
 
-[[/images/ComboPathsAndMix-ups.png|A diagram illustrating the decision making challenge introduced by the combo system]]
+    [[/images/ComboPathsAndMix-ups.png|A diagram illustrating the decision making challenge introduced by the combo system]]
 
 ### Specials in Combos
 
