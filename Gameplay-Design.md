@@ -45,7 +45,7 @@
     - *I know that you know that I know that...*
 - Clashes, or situations where both characters selected the same move, will do chip damage to both players to prevent rounds getting stalled or taking too long.
 
-[[/images/CoreMoveInteractions-2.png|Diagram showing the interactions between all of the core moves]]
+[[/images/CoreMoveInteractions.png|Diagram showing the interactions between all of the core moves]]
 
 ## Special
 
@@ -180,15 +180,15 @@
 
     | Move | If move started combo | If move is part of combo |
     | --- | --- | --- |
-    | `Light` | `Heavy` | `Grab` |
-    | `Heavy` | `Grab` | `Grab` |
-    | `Parry` | `Grab` | `---` |
+    | `Light` | `Light` | `Grab` |
+    | `Heavy` | `Grab` | `---` |
+    | `Parry` | `Light` | `---` |
     | `Grab` | `Light` | `Grab` |
 
 - Example sequences:
-    - `Light`, `Heavy`, `Grab`
-    - `Heavy`, `Grab`, `Grab`
-    - `Parry`, `Grab`
+    - `Light`, `Light`, `Grab`
+    - `Heavy`, `Grab`
+    - `Parry`, `Light`, `Grab`
     - `Grab`, `Light`, `Grab`, `Grab`
 
 ### Special Move
