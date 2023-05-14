@@ -108,12 +108,15 @@
     - The combo count will increase
     - The move will benefit from being part of a combo
     - The combo path is "reset", such that the next follow-up is determined as if the mix-up was a new opener.
-- If a player chooses the mix-up option and achieves a hit, but the opponent had not picked the counter to their natural combo, then
-    - The combo count will increase, however it will be a "normal" hit
-    - The move will benefit from being part of a combo, but
-    - That hit will **not** be considered an opener in the combo path.
 - The following diagram assumes mix-ups hit the combo counters (i.e. were not normal hits)
     [[/images/ComboPathsAndMix-ups.png|A diagram illustrating the decision making challenge introduced by the combo system]]
+
+### Normal hits
+
+- If a player achieves a hit after a combo opener, but the move was either: A) Not the next move in their combo path, B) A mix-up selection but the opponent did not choose the counter to their combo, or C) Neither their combo move nor a successful mix-up, then
+    - The combo count will increase, however it will be a "normal" hit
+    - The move will **not** benefit from being part of a combo for damage/special meter/knockback calculation
+    - That hit will **not** be considered an opener in the combo path
 
 ### Specials in Combos
 
