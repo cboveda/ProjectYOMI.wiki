@@ -215,14 +215,14 @@
 
 - Example sequences:
 
-    *(MU) = Mix-up hit, (N) = Normal hit*
+    *(MU) = Mix-up hit; (N) = Normal hit, combo dropped*
     
-    - `Light` >> `Heavy` >> `Heavy`
-    - `Light` >> `Light` (MU) >> `Heavy`
-    - `Light` >> `Light` (MU) >> `Parry` (MU) >> `Heavy` >> `Heavy`
-    - `Light` >> `Light` (N) >> `Heavy` >>  `Heavy` (MU) >> `Grab`
+    - `Light` &rarr; `Heavy` &rarr; `Heavy`
+    - `Light` &rarr; `Parry` (MU) &rarr; `Heavy`
+    - `Light` &rarr; `Parry` (MU) &rarr; `Parry` (MU) &rarr; `Heavy`
+    - `Light` &rarr; `Parry` (N) &rarr; `Heavy` &rarr;  `Heavy`
+    - `Heavy` &rarr; `Grab` &rarr; `Heavy` &rarr; `Heavy`
     
-
 
 ### Special Move
 
@@ -273,11 +273,11 @@
 
 - Example sequences:
 
-    *(MU) = Mix-up hit, (N) = Normal hit*
+    *(MU) = Mix-up hit; (N) = Normal hit, combo dropped*
     
-    - `Parry` >> `Light` >> `Light`
-    - `Parry` >> `Heavy` (MU) >> `Light` >> `Grab` >> `Light`
-    - `Parry` >> `Heavy` (N) >> `Heavy` (MU) >> `Light` >> `Light`
+    - `Parry` &rarr; `Light` &rarr; `Light`
+    - `Parry` &rarr; `Heavy` (MU) &rarr; `Light` &rarr; `Grab` &rarr; `Light`
+    - `Parry` &rarr; `Heavy` (N) &rarr; `Heavy` (MU) &rarr; `Light` &rarr; `Light`
 
 ### Special Move
 
@@ -328,11 +328,11 @@
 
 - Example sequences:
 
-    *(MU) = Mix-up hit, (N) = Normal hit*
+    *(MU) = Mix-up hit; (N) = Normal hit, combo dropped*
     
-    - `Heavy` >> `Grab` >> `Grab`
-    - `Heavy` >> `Parry` (MU) >> `Light` >> `Grab`
-    - `Heavy` >> `Parry` (N) >> `Heavy` >> `Light` (MU) >> `Light` >> `Grab`
+    - `Heavy` &rarr; `Grab` &rarr; `Grab`
+    - `Heavy` &rarr; `Parry` (MU) &rarr; `Light` &rarr; `Light` &rarr; `Grab`
+    - `Heavy` &rarr; `Parry` (N) &rarr; `Light` &rarr; `Heavy` (MU) &rarr; `Grab`
 
 ### Special Move
 
