@@ -80,7 +80,7 @@
 ### General
 
 - All characters will have combo sequences that will do extra damage if selected.
-- Generally, parry is not a combo follow-up option
+- Generally, parry is not a combo follow-up option (although it is a viable mix-up)
 - After after losing their combo, no move will be empowered--the player must get an opening by landing a hit with another move to start a new combo sequence.
 - Combo path definitions for each character will have two parts: the follow-up move if the hit was the start of a combo, and the follow-up move if the hit was itself part of a combo.
 - Combos do not end. A player may continue selecting their empowered combo sequence for as long as they choose to. 
@@ -100,7 +100,6 @@
     - Perhaps the opponent combo path could be shown for "casual" format games, and hidden for "competetive" format games.
 - After a hit, the player will have to decide each turn to choose the combo move for extra damage, or to attempt to counter the counter to their combo move. Countering the counter to a move is called a [mix-up](#mix-ups).
 
-
 ### Mix-ups
 
 - A mix-up is when a player selects an option that counters the counter to their combo path.
@@ -113,10 +112,10 @@
 
 ### Normal hits
 
-- If a player achieves a hit after a combo opener, but the move was either: A) Not the next move in their combo path, B) A mix-up selection but the opponent did not choose the counter to their combo, or C) Neither their combo move nor a successful mix-up, then
-    - The combo count will increase, however it will be a "normal" hit
+- If a player achieves a hit after a combo opener, but the move was either: A) Not the next move in their combo path, B) A mix-up selection but the opponent did not choose the counter to their combo, or C) Neither their combo move nor a successful mix-up, then it is a normal hit
+    - The combo count will **not** increase
     - The move will **not** benefit from being part of a combo for damage/special meter/knockback calculation
-    - That hit will **not** be considered an opener in the combo path
+    - That hit will be considered an opener in the combo path
 
 ### Specials in Combos
 
@@ -144,7 +143,7 @@
 - The following diagram illustrates the 5 possible outcomes after a light attack combo opener (using the "Finesse" character tree).
 
     [[/images/CombatEvaluationExample.png|Visual representation of an example of combat evaluation]]
-    
+
 ---
 
 # Characters
@@ -190,6 +189,10 @@
         </tr>
     </table>
 
+- Combo Diagram:
+
+    [[/images/StrengthComboDiagram.png|Strength combo diagram]]
+
 - Example sequences:
 
     *(MU) = Mix-up hit, (N) = Normal hit*
@@ -203,7 +206,8 @@
 
 ### Special Move
 
-- `//TODO`
+- Requires hit to take effect: Yes
+- Effect: Double knockback.
 
 ## Agility
 
@@ -243,6 +247,10 @@
         </tr>
     </table>
 
+- Combo Diagram:
+
+    [[/images/AgilityComboDiagram.png|Agility combo diagram]]
+
 - Example sequences:
 
     *(MU) = Mix-up hit, (N) = Normal hit*
@@ -253,7 +261,8 @@
 
 ### Special Move
 
-- `//TODO`
+- Requires hit to take effect: No
+- Effect: Special is usable again for free for the next two turns, and special gain is disabled until it is used again or effect expires.
 
 ## Finesse
 
@@ -293,6 +302,10 @@
         </tr>
     </table>
 
+- Combo Diagram:
+
+    [[/images/FinesseComboDiagram.png|Finesse combo diagram]]
+
 - Example sequences:
 
     *(MU) = Mix-up hit, (N) = Normal hit*
@@ -303,7 +316,8 @@
 
 ### Special Move
 
-- `//TODO`
+- Requires hit to take effect: No
+- Effect: Lock out the opponents move from being selected again for X turns.
 
 ---
 
