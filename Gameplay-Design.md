@@ -184,7 +184,7 @@
             <th colspan=2 style="text-align: center">Next Move</th>
         </tr>
         <tr>
-            <th>Was last move an opener, mix-up, or used after special?</th>
+            <th>Was last move an opener, mix-up, or used after special?<br />(i.e. Fresh?)</th>
             <th>Else</th>
         </tr>
         <tr>
@@ -242,7 +242,7 @@
             <th colspan=2 style="text-align: center">Next Move</th>
         </tr>
         <tr>
-            <th>Was last move an opener, mix-up, or used after special?</th>
+            <th>Was last move an opener, mix-up, or used after special?<br />(i.e. Fresh?)</th>
             <th>Else</th>
         </tr>
         <tr>
@@ -297,7 +297,7 @@
             <th colspan=2 style="text-align: center">Next Move</th>
         </tr>
         <tr>
-            <th>Was last move an opener, mix-up, or used after special?</th>
+            <th>Was last move an opener, mix-up, or used after special?<br />(i.e. Fresh?)</th>
             <th>Else</th>
         </tr>
         <tr>
