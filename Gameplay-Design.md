@@ -1,6 +1,6 @@
 # Strategy
 
-- **Yomi** as defined by the Fighting Game Glossary [(:link:)](https://glossary.infil.net/?t=Yomi) is to "read your opponent's intentions and counter them."
+- The word ***Yomi*** means to read your opponent's intentions and counter them (Fighting Game Glossary [(:link:)](https://glossary.infil.net/?t=Yomi)).
 - This game is fundamentally about observing your opponent, knowing their motivations and patterns, and selecting the correct move to counter them.
 - Effectively countering your opponent will require game knowledge of move interactions, character effects, special moves, and combo paths, and the ability to apply that knowledge rapidly within the short turn duration.
 
