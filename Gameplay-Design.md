@@ -345,4 +345,9 @@
 
 ## Ring Out
 
-- 
+- When getting hit a player will be knocked backwards, towards the edge of the stage.
+- If a player is knocked off the stage, the opponent wins regardless of the player's health.
+- The only scenario that does not result in knockback to either player is a clash.
+- While a player is on their own half of the stage, they will have a 2x multiplier applied to the knockback they transmit, allowing the player to more quickly retake neutral stage position.
+
+    [[/images/KnockbackExample.png|Knockback example]]
