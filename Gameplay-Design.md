@@ -199,30 +199,26 @@
         </tr>
         <tr>
             <td><code>Parry</code></td>
-            <td><code>Heavy</code></td>
             <td><code>Light</code></td>
+            <td><code>---</code></td>
         </tr>
         <tr>
             <td><code>Grab</code></td>
-            <td><code>Light</code></td>
             <td><code>Heavy</code></td>
+            <td><code>Light</code></td>
         </tr>
     </table>
 
 - Combo Diagram:
 
-    [[/images/StrengthComboDiagram.png|Strength combo diagram]]
+    [[/images/StrengthComboDiagramV2.png|Strength combo diagram]]
 
 - Example sequences:
-
-    *(MU) = Mix-up hit; (N) = Normal hit, combo dropped*
     
     - `Light` &rarr; `Heavy` &rarr; `Heavy`
-    - `Light` &rarr; `Parry` (MU) &rarr; `Heavy`
-    - `Light` &rarr; `Parry` (MU) &rarr; `Parry` (MU) &rarr; `Heavy`
-    - `Light` &rarr; `Parry` (N) &rarr; `Heavy` &rarr;  `Heavy`
-    - `Heavy` &rarr; `Grab` &rarr; `Heavy` &rarr; `Heavy`
-    
+    - `Heavy` &rarr; `Grab` &rarr; `Light` &rarr; `Heavy`
+    - `Parry` &rarr; `Light` &rarr; `Heavy`
+    - `Grab` &rarr; `Heavy` &rarr; `Heavy`
 
 ### Special Move
 
@@ -252,13 +248,13 @@
         </tr>
         <tr>
             <td><code>Heavy</code></td>
-            <td><code>Light</code></td>
+            <td><code>Grab</code></td>
             <td><code>Light</code></td>
         </tr>
         <tr>
             <td><code>Parry</code></td>
             <td><code>Light</code></td>
-            <td><code>Grab</code></td>
+            <td><code>---</code></td>
         </tr>
         <tr>
             <td><code>Grab</code></td>
@@ -269,15 +265,14 @@
 
 - Combo Diagram:
 
-    [[/images/AgilityComboDiagram.png|Agility combo diagram]]
+    [[/images/AgilityComboDiagramV2.png|Agility combo diagram]]
 
 - Example sequences:
-
-    *(MU) = Mix-up hit; (N) = Normal hit, combo dropped*
     
-    - `Parry` &rarr; `Light` &rarr; `Light`
-    - `Parry` &rarr; `Heavy` (MU) &rarr; `Light` &rarr; `Grab` &rarr; `Light`
-    - `Parry` &rarr; `Heavy` (N) &rarr; `Heavy` (MU) &rarr; `Light` &rarr; `Light`
+    - `Light` &rarr; `Grab` &rarr; `Light` &rarr; `Light`
+    - `Heavy` &rarr; `Grab` &rarr; `Light`
+    - `Grab` &rarr; `Heavy` &rarr; `Light`
+    - `Parry` &rarr; `Light`
 
 ### Special Move
 
@@ -313,26 +308,25 @@
         <tr>
             <td><code>Parry</code></td>
             <td><code>Light</code></td>
-            <td><code>Heavy</code></td>
+            <td><code>---</code></td>
         </tr>
         <tr>
             <td><code>Grab</code></td>
-            <td><code>Light</code></td>
+            <td><code>Heavy</code></td>
             <td><code>Grab</code></td>
         </tr>
     </table>
 
 - Combo Diagram:
 
-    [[/images/FinesseComboDiagram.png|Finesse combo diagram]]
+    [[/images/FinesseComboDiagramV2.png|Finesse combo diagram]]
 
 - Example sequences:
-
-    *(MU) = Mix-up hit; (N) = Normal hit, combo dropped*
     
+    - `Light` &rarr; `Light` &rarr; `Grab` &rarr; `Grab`
     - `Heavy` &rarr; `Grab` &rarr; `Grab`
-    - `Heavy` &rarr; `Parry` (MU) &rarr; `Light` &rarr; `Light` &rarr; `Grab`
-    - `Heavy` &rarr; `Parry` (N) &rarr; `Light` &rarr; `Heavy` (MU) &rarr; `Grab`
+    - `Parry` &rarr; `Light` &rarr; `Grab`
+    - `Grab` &rarr;  `Heavy` &rarr; `Grab`
 
 ### Special Move
 
@@ -349,5 +343,6 @@
 - If a player is knocked off the stage, the opponent wins regardless of the player's health.
 - The only scenario that does not result in knockback to either player is a clash.
 - While a player is on their own half of the stage, they will have a 2x multiplier applied to the knockback they transmit, allowing the player to more quickly retake neutral stage position.
+    - If a player special modifies the knockback amount and is used while that player is on their own half, the modifications to the knockback will be additive not multiplicative.
 
     [[/images/KnockbackExample.png|Knockback example]]
