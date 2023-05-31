@@ -26,13 +26,60 @@
 
 ## States
 
+- The players transition between three different states throughout the game.
+- The moves available to each player are different depending on what state they are in.
+
 ### Neutral
+
+- In the neutral state, the moves are oriented around creating an opening and gaining advantage.
+- The moves are:
+    - Poke
+    - Grab
+    - Parry
+- These three moves have a *rock-paper-scissors*-esque interaction with one another, wherein:
+    - Poke beats Grab
+    - Grab beats Parry
+    - Parry beats Poke
+
+    [[/images/NeutralMoveInteractions.png|Neutral Move Interaction Diagram]]
 
 ### Advantage
 
+- In the advantage state, the moves are oriented around building and eventually finishing a combo.
+- The moves are:
+    - Light
+    - Heavy
+    - Throw
+    - Special
+
+#### Special
+
+- The Special move is the punctuation to the combo.
+- Upon using the special move, the game will be returned to neutral state.
+- The Special is only available to use when the special meter is full.
+- Special meter is gained by:
+    - Dealing damage (++)
+    - Receiving damage (+)
+- The Special beats all defensive options except Evade
+- The Special move will have increased effect (damage, knockback, or both) depending on the length of the combo before it was used
+
 ### Disadvantage
 
-## Interactions
+- In the disadvantage state, the moves are oriented around defending against and trying to escape the opponent's combo.
+- The moves are:
+    - Guard
+    - Sidestep
+    - Tech
+    - Retreat
+
+#### Evade
+
+- 
+
+
+### Interactions between Advantage and Disadvantage
+
+    [[/images/NonNeutralMoveInteractions.png|Non-Neutral Move Interaction Diagram]]
 
 ---
 
@@ -44,20 +91,13 @@
 
 ## Combo Breaker
 
-
-
 ## Strategy Impact
-
-
 
 ---
 
 # Evaluating Combat
 
-- Evaluation of each turn depends on a combination of the following:
-    - Is the game in a neutral state, or did a player get a hit last turn?
-    - If a player got a hit last turn, were they in a combo?
-    - *to be continued...*
+- *to be continued...*
 
 ---
 
