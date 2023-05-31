@@ -79,7 +79,7 @@
 
 ### Interactions between Advantage and Disadvantage
 
-    [[/images/NonNeutralMoveInteractions.png|Non-Neutral Move Interaction Diagram]]
+[[/images/NonNeutralMoveInteractions.png|Non-Neutral Move Interaction Diagram]]
 
 ---
 
